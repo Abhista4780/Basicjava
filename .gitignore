@@ -1,0 +1,14 @@
+#Eclipse files
+.settings/
+.classpath
+.project
+bin/
+target/
+*.class
+
+#OS files
+/DS_StoreThumbs.db
+
+#IDE files
+.idea/
+*.iml
